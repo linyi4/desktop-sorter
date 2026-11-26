@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本机自用
+说明.md
+rules.json
+_shot*.png
+logs/
